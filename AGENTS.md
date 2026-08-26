@@ -165,6 +165,20 @@ tests/           — Test suite
 
 `commands/` remains in the repo for compatibility, but the long-term direction is skills-first.
 
+## Cloud Agent Development
+
+Cloud Agents use `.cursor/environment.json` and `scripts/cloud-agent-install.sh` for bootstrap.
+
+| Task | Command |
+| --- | --- |
+| Install / refresh deps | `./scripts/cloud-agent-install.sh` |
+| Run full test suite | `node tests/run-all.js` or `npm test` |
+| Lint | `npm run lint` |
+| Capabilities dashboard | `npm run dashboard:web` (http://127.0.0.1:3456) |
+| Python tests | `python3 -m pytest tests/test_*.py -m "not integration"` |
+
+The install script enables Yarn 4 via Corepack, runs `npm ci --ignore-scripts`, and installs Python dev deps when `python3` is available.
+
 ## Success Metrics
 
 - All tests pass with 80%+ coverage
