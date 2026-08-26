@@ -11,7 +11,7 @@
   "terminals": [
     {
       "name": "dashboard",
-      "command": "npm run dashboard:web",
+      "command": "cd /agent/repos/ECC && npm run dashboard:web",
       "description": "ECC capabilities dashboard (agents, skills, commands, hooks, rules)"
     }
   ]
