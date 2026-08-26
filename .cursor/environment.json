@@ -1,7 +1,7 @@
 {
   "name": "ECC",
   "user": "ubuntu",
-  "install": "./scripts/cloud-agent-install.sh",
+  "install": "cd /agent/repos/ECC && ./scripts/cloud-agent-install.sh",
   "ports": [
     {
       "name": "capabilities-dashboard",
