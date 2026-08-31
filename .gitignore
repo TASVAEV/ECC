@@ -63,6 +63,12 @@ logs/
 # Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
 
 # Task files (Claude Code teams)
 tasks/

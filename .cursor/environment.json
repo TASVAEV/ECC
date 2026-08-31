@@ -1,0 +1,18 @@
+{
+  "name": "ECC (ecc-universal)",
+  "user": "ubuntu",
+  "install": "./scripts/cloud-agent-install.sh",
+  "terminals": [
+    {
+      "name": "dashboard",
+      "command": "npm run dashboard:web",
+      "description": "ECC capabilities web dashboard (agents, skills, commands, rules, MCPs, hooks) on http://127.0.0.1:3456"
+    }
+  ],
+  "ports": [
+    {
+      "name": "dashboard",
+      "port": 3456
+    }
+  ]
+}
